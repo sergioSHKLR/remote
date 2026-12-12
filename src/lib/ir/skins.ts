@@ -1,6 +1,7 @@
 import type { AcState } from "@/lib/ir/protocol";
 import samsungJson from "@/skins/samsung-bn59-01199f.irskin.json";
 import lgJson from "@/skins/lg-tv.irskin.json";
+import lgSlimJson from "@/skins/lg-tv-slim.irskin.json";
 import homecoJson from "@/skins/homeco.irskin.json";
 
 export type Glyph = "power" | "up" | "down" | "left" | "right" | "play" | "pause" | "stop" | "rew" | "ff" | "mute" | "back";
@@ -66,7 +67,7 @@ export type Skin = {
 
 // Built-in skins exported from the live remir.grok.me v35 on Nov 17, 2026.
 
-export const BUILTINS: Skin[] = [samsungJson, lgJson, homecoJson].map((s) => ({ ...(s as unknown as Skin), builtin: true }));
+export const BUILTINS: Skin[] = [samsungJson, lgJson, lgSlimJson, homecoJson].map((s) => ({ ...(s as unknown as Skin), builtin: true }));
 
 export const DEFAULT_AC: AcState = {
   power: true,
