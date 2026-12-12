@@ -558,10 +558,10 @@
     {
       "shape": "round",
       "radius": 9,
-      "bg": "#a5d8ff",
-      "fg": "#1c1e22",
-      "border": "#74c0fc",
-      "fontSize": 12,
+      "bg": "#2a2e34",
+      "fg": "#f3f5f7",
+      "border": "#454b54",
+      "fontSize": 11,
       "weight": 650,
       "opacity": 1,
       "repeat": false,
@@ -580,10 +580,10 @@
     {
       "shape": "round",
       "radius": 9,
-      "bg": "#a5d8ff",
-      "fg": "#1c1e22",
-      "border": "#74c0fc",
-      "fontSize": 12,
+      "bg": "#2a2e34",
+      "fg": "#f3f5f7",
+      "border": "#454b54",
+      "fontSize": 11,
       "weight": 650,
       "opacity": 1,
       "repeat": false,
@@ -597,21 +597,21 @@
       "x": 16,
       "y": 487,
       "w": 84,
-      "h": 42
+      "h": 46
     },
     {
       "shape": "round",
       "radius": 9,
-      "bg": "#a5d8ff",
-      "fg": "#1c1e22",
-      "border": "#74c0fc",
-      "fontSize": 11,
+      "bg": "#2a2e34",
+      "fg": "#f3f5f7",
+      "border": "#454b54",
+      "fontSize": 18,
       "weight": 650,
       "opacity": 1,
       "repeat": false,
       "tracking": 0.3,
       "id": "ffwd",
-      "label": "FFWD",
+      "label": "",
       "action": {
         "t": "cmd",
         "cmd": 144
@@ -619,7 +619,9 @@
       "x": 154,
       "y": 697,
       "w": 61,
-      "h": 42
+      "h": 42,
+      "glyph": "ff",
+      "iconOnly": true
     }
   ]
 }
